@@ -16,7 +16,7 @@
     "start": "pnpm build && node build/js/main.js"
   },
   "dependencies": {
-    "@apollo/server": "^4.11.3",
+    "@apollo/server": "^5.5.0",
     "@prisma/client": "6.2.1",
     "graphql": "^16.10.0"
   },
